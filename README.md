@@ -41,11 +41,18 @@
 
 *"Molena needs her tools — make sure your environment is ready!"*
 
+### 🪄 Option A: One-Click Launch (Easiest for Windows — No Terminal Needed!)
+1. Install **Python 3.10+** from [python.org](https://www.python.org/downloads/) *(tick **"Add python.exe to PATH"**)*.
+2. Click the green **Code** button above → **Download ZIP** and extract the folder.
+3. Double-click **`Start_Molena.bat`** — Molena sets up her environment automatically and opens her tropical parrot window! 🦜✨
+
+### 💻 Option B: Terminal Setup
+
 1. **Install Python 3.10+**
 2. **Clone the project folder:**
    ```bash
-   git clone https://github.com/Salt73/Molena.git
-   cd Molena
+   git clone https://github.com/Salt73/Molena-the-parrot.git
+   cd Molena-the-parrot
    ```
 3. **Create and activate a virtual environment (recommended):**
    - **Windows:**
